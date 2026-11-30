@@ -1,0 +1,5 @@
+Use.useAndroidX: true
+locate {
+   url.GitHub: https://github.com/tarzarov588/Unixh-language
+   url.testsGitHub: https://github.com/tarzarov588/Unixh-language/.unx/main/examples/compilation
+}
