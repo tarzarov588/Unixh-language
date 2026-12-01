@@ -1,0 +1,46 @@
+name: Unixh
+extension: ".unx"
+versionComplete: "3.0.11.2"
+versionCurt: "3"
+release: "LTS 3"
+creator: 
+      org: "Corporação Abecáz"
+      creatorOfficial: "Curaçao Abecáz de Tarzarov Carvalho"
+creation_date: "2026-11-30"
+category: "cross-platform-app-development"
+primary_purpose: "application-compilation"
+paradigm:
+  - procedural
+  - object-oriented
+  - functional
+execution_model: "compiled"
+compiler:
+  name: "Unixhc"
+  implementation_language: "C++20"
+cli:
+  name: "unixh"
+ide:
+  name: "UnixhIDE"
+package_manager:
+  name: "UnixPM"
+standard_library:
+  name: "USL"
+  full_name: "Unixh Standard Library"
+  version_name: "3.0.11.2, Stantic Library Resources 3.2.0.11"
+platforms:
+  - Android
+  - iOS
+  - Windows
+  - macOS
+  - Linux
+license: "MIT"
+hash_algorithm: "SHA-256"
+module_system:
+  keyword: "module"
+documentation:
+  platform: "GitHub"
+  status: "planned"
+syntax:
+  status: "to-be-defined"
+  definer_url: "https://github.com/tarzarov588/Unixh-language/.unx/main/example/compiler"
+description: "Unixh is a compiled, cross-platform programming language primarily focused on application development for Android, iOS, Windows, macOS, and Linux."
