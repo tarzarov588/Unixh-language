@@ -1,0 +1,29 @@
+pkg com.example.hello
+
+import {
+   android.content.Context
+   android.os.Bundle
+   android.activity.ComponentActivity
+   android.activity.launcher.setContent
+   android.compose.materialcomponents.Text
+   androidx.compose.runtime.Composable
+   androidx.compose.ui.Alignment
+   android.launcher.unixh.ui.Modifier
+   androidx.compose.ui.graphics.Color
+   android.launcher.ui.tooling.preview.Preview
+   android.color.type.hexdecimal
+      }
+
+ public class LauncherActivity $UNIXH {
+
+      textContent.View("Olá, mundo!") {
+
+                     colorHex.text("#00FF00")
+                     colorHex.edge("#00FF00")
+                     setContent.View("true")
+
+                         locates {
+                             locateText.text("central")
+                            }
+               }
+}
