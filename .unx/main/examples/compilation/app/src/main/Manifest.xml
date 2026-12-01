@@ -15,7 +15,7 @@
         android:applicationID="com.example.hello">
 
         <activity
-            android:name=".LauncherActivity"
+            android:name=".LauncherActivity", "UiActivity"
             android:exported="true">
 
             <intent-filter>
