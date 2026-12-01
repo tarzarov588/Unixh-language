@@ -1,0 +1,11 @@
+pkg material:unixhComponents/Ui >>launcher<<
+pkg material:unixhComponents/Color.Hex >>color<<
+
+public class UiActivity $UNIXH {
+            
+               locateConnect.main("LauncherActivity") {
+
+                       uiColor.color("#FFFFFF")
+                       edgeColor.color("#FFFFFF")
+                                    }
+}
